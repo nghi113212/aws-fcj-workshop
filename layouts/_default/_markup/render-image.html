@@ -1,0 +1,3 @@
+{{- $destination := replaceRE "^/" "" .Destination -}}
+{{- $src := $destination | absURL -}}
+<img src="{{ $src }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}>
