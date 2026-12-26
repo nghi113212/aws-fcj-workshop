@@ -33,7 +33,7 @@ jobs:
         run: |
           hugo \
             --minify \
-            --baseURL " https://nghi113212.github.io/aws-fcj-workshop/ "
+            --baseURL "https://nghi113212.github.io/aws-fcj-workshop/"
             
       - name: Upload artifact for GitHub Pages
         uses: actions/upload-pages-artifact@v3
